@@ -1,0 +1,19 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": [
+    "navigationstack"
+  ],
+  "ios": {
+    "iosModuleName": "NitroNavigationStack"
+  },
+  "android": {
+    "androidNamespace": [
+      "navigationstack"
+    ],
+    "androidCxxLibName": "NitroNavigationStack"
+  },
+  "autolinking": {},
+  "ignorePaths": [
+    "**/node_modules"
+  ]
+}
